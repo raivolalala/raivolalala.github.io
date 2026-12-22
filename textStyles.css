@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css?family=Bowlby+One+SC');
+
+@keyframes animate {
+    from {
+        background-position-x: 0vw;
+    }
+    to {
+        background-position-x: 200vw;
+    }
+}
+
+/* @-webkit-keyframes animate {
+    from {
+        background-position-x: 100%;
+    }
+    to {
+        background-position-x: 200%;
+    }
+} */
+
+.hugeName h1 {
+    padding: 0%;
+    margin: 0%;
+    font-family: 'Bowlby One SC', cursive;
+    font-size: 100px;
+    color: rgba(225, 225, 225, 0.2);
+    background-image: url("https://images.pexels.com/photos/325153/pexels-photo-325153.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=350");
+    background-repeat: repeat-x;
+    background-position: left;
+    background-size: cover;
+    background-clip: text;
+    -webkit-background-clip: text;
+    /* animation: animate 15s linear infinite;
+    -webkit-animation: animate 15s linear infinite; */
+    animation-name: animate;
+    animation-duration: 15s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 50;
+}
+
+.epitaph h1  {
+    padding: 0%;
+    margin: 0%;
+    font-family: 'Bowlby One SC', cursive;
+    font-size: 100px;
+    color: rgba(225, 225, 225, 0.2);
+    background-image: url("Images/no_war.jpg");
+    background-repeat: repeat-x;
+    background-position: left;
+    background-size: cover;
+    background-clip: text;
+    -webkit-background-clip: text;
+    /* animation: animate 15s linear infinite;
+    -webkit-animation: animate 15s linear infinite; */
+    animation-name: animate;
+    animation-duration: 15s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 50;
+}
+
+.linkBox a {
+    font-family: 'Bowlby One SC', cursive;
+    color: green;
+    display: block;
+}
+
+#navigation a {
+    font-family: 'Bowlby One SC', cursive;
+    text-decoration-line: none;
+    /* transition: opacity 0.35s, transform 0.35s; */
+    margin: 0.5em 0.5em;
+    display: inline-block;
+    color: beige;
+    /* opacity: 1; */
+    transform: scale(1);
+}
+
+#navigation a:after {
+    content: '';
+    position: absolute;
+    left: 0;
+    /*color: blue;*/
+    display: inline-block;
+    height: 1em;
+    width: 100%;
+    border-bottom: 1px solid;
+    margin-top: 10px;
+    opacity: 0;
+    -webkit-transition: opacity 0.35s, -webkit-transform 0.35s;
+    transition: opacity 0.35s, transform 0.35s;
+    -webkit-transform: scale(0, 1);
+    transform: scale(0, 1);
+}
+
+#navigation a:hover:after {
+    opacity: 1;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+}
+
+p {
+    font-family: 'Bowlby One SC', cursive;
+    color: aliceblue;
+    position: center;
+    white-space: normal;
+    overflow-wrap: break-word;
+}
+
+p a {
+	color: green;
+}

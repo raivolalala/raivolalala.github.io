@@ -1,0 +1,4 @@
+This is a Brave Rewards publisher verification file.
+
+Domain: raivolallo.azurewebsites.net
+Token: 83d7929857eb96cacd852f55d851162b5c779e15efedd390950fc71231d79f0c
